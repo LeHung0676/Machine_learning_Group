@@ -132,5 +132,3 @@ Bảng đầy đủ: `reports/tables/`. Hình cho báo cáo/slide/poster: `repor
 Nhóm ghi nhận các nguồn hỗ trợ đã sử dụng:
 
 - Thư viện: NumPy, Pandas, Scikit-learn, Matplotlib, Seaborn, Streamlit.
-
-- Claude (Anthropic): lên kế hoạch; hỗ trợ viết notebook 07–09, `src/predict.py`, `app/app.py` và các test `tests/test_lag_features.py`, `tests/test_predict.py`.
